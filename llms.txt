@@ -20,7 +20,7 @@ img2vid takes an ordered folder of images and converts them into a video slidesh
 - Language: Python 3.12
 - Package manager: uv
 - Frameworks: Flask 3.0 (web), Click (CLI), moviepy (video)
-- License: Apache-2.0
+- License: MITNC-1.0
 
 ## Key Files
 
